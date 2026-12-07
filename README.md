@@ -1,6 +1,6 @@
 # Aegis v2.1.0: Leaner and Meaner
 
-![Aegis: Build with AI. Decide with confidence.](assets/aegis-hero-v2.png)
+![Aegis: Discover, Plan, Build. A steel shield with a Gorgon relief against green digital rain.](assets/aegis-hero-gorgon.png)
 
 Aegis helps an AI coding assistant turn an idea into bounded work, tested changes, and reviewable decisions. Use `$aegis` in Codex; the version is shown separately as **Aegis v2.1.0**.
 
